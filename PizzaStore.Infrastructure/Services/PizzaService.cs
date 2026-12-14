@@ -85,7 +85,7 @@ namespace PizzaStore.Infrastructure.Services
 
             return true;
         }
-
+ 
         private static PizzaResponseDto MapToDto(Pizza pizza) =>
             new(
                 pizza.Id,
