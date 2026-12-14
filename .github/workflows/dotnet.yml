@@ -5,9 +5,9 @@ name: .NET
 
 on:
   push:
-    branches: [ "main" ]
+  branches: [ "main", "controllers" ]
   pull_request:
-    branches: [ "main" ]
+  branches: [ "main", "controllers" ]
 
 jobs:
   build:
