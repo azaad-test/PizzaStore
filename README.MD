@@ -1,6 +1,6 @@
-# PizzaStore REST API (.NET 8 + Clean Architecture)
+# PizzaStore REST API (.NET + Clean Architecture)
 
-A production-structured RESTful backend API built with **ASP.NET Core 8 Minimal APIs**, **Entity Framework Core**, **JWT Bearer Authentication**, **xUnit Integration Testing**, and **Docker Compose**.
+A production-structured RESTful backend API built with **ASP.NET Core Minimal APIs**, **Entity Framework Core**, **JWT Bearer Authentication**, **xUnit Integration Testing**, and **Docker Compose**.
 
 ## Architecture
 
@@ -14,7 +14,7 @@ Structured into 4 Clean Architecture layers enforcing inward-only dependencies:
 
 ## Tech Stack
 
-- **.NET 8** (C# 12, Minimal APIs)
+- **.NET ** (C# 12, Minimal APIs)
 - **Entity Framework Core 8** & **SQL Server 2022**
 - **JWT Bearer Authentication & Role-Based Authorization** (`Admin` / `Customer`)
 - **xUnit** & `Microsoft.AspNetCore.Mvc.Testing`
